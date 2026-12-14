@@ -1,16 +1,10 @@
-# Fundamentals of Information Security
+# Information Security (ECE/CS 5560)
 
-**ECE/CS 5560 · Ethan Kao**
+Crypto labs from the course, mostly in C and Python.
 
-Hands-on cryptography labs, mostly in C and Python, many run in Docker containers.
+- `Lab_symmetric`, `HW2`: AES in ECB, CBC and OFB modes, encrypting images to see why ECB is bad, and a known-IV attack on an encryption oracle running in Docker.
+- `HW3`: why seeding a key generator with the current time is a bad idea, and generating keys properly.
+- `HW4`: RSA encryption and signatures using OpenSSL's BIGNUM library.
+- `HW5`: making two different files with the same MD5 hash using `fastcoll`.
 
-| Folder | Lab | What I did |
-|---|---|---|
-| `Lab_symmetric`, `HW2` | Secret-key encryption | AES in ECB/CBC/OFB modes, encrypted-image experiments, a known-IV attack against an encryption-oracle server |
-| `HW3` | Pseudo-random number generation | Showed why time-seeded random keys are predictable, and generated keys safely (`task1`–`task5`) |
-| `HW4` | Public-key cryptography | RSA encryption, decryption and digital signatures with big-number arithmetic (OpenSSL BIGNUM) |
-| `HW5` | Hash collisions | Built MD5 collisions with `fastcoll` and showed how two different files can share one hash |
-
-**Tech:** C · Python · OpenSSL · Docker · Linux
-
-Two large HW archives (HW3 answers, HW5 files) are not included because of GitHub's file-size limit.
+A couple of large zip files from HW3 and HW5 were too big for GitHub and aren't included.
